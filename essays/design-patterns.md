@@ -28,7 +28,7 @@ What I find interesting about design patterns is that developers can use them wi
 
 ## From Theory to Real Code
 
-For our final project, my team is developing Manoa Bathroom Finder, a web application that helps UH Mānoa students find bathrooms around campus. The application includes bathroom information, maps, ratings, and user dashboards. Looking at our project's code, I noticed several examples of design patterns.
+For our final project, my team is developing Manoa Bathroom Finder, a web application that helps UH Mānoa students find bathrooms around campus. The application includes bathroom information, search filters, ratings, and user and admin dashboards. Looking at our project's code, I noticed several examples of design patterns.
 
 One example is the **Singleton Pattern**, which is a creational design pattern. In our `prisma.ts` file, we use the following code:
 
@@ -40,7 +40,7 @@ if (process.env.NODE_ENV !== 'production') {
 }
 ```
 
-Instead of always creating a new Prisma client, this code checks whether an existing instance is available. This Singleton-style approach helps prevent unnecessary client instances, especially during development when the application frequently reloads.
+Instead of always creating a new Prisma client, this code checks whether an existing instance is available. This Singleton-style approach helps prevent unnecessary client instances, especially during development when the application frequently reloads. Both our `dashboardData.ts` and `adminData.ts` files use this shared Prisma client to retrieve information from the database.
 
 Another example is the **Adapter Pattern**, which is a structural design pattern. Our project uses the PostgreSQL adapter for Prisma:
 
@@ -54,9 +54,11 @@ Both examples can be found in our project's [prisma.ts file](https://github.com/
 
 ## Keeping Everything Organized
 
-Our project also follows **component-based design**. We have separate React components such as `Navbar.tsx`, `Footer.tsx`, and `LoadingSpinner.tsx`. Having individual components makes the code easier to reuse and maintain instead of writing the same code repeatedly.
+Our project also follows **component-based design**. One example is our `BathroomDirectoryClient` component, which allows users to search, filter, and sort bathrooms around campus. We use React Bootstrap components such as cards and badges to display bathroom information, including ratings, accessibility, and amenities.
 
-We also separate our application pages, components, database operations, and authentication into different files and folders. This follows the principle of **separation of concerns**, which helps keep our project organized, especially when multiple team members are working on different features.
+Instead of manually creating a separate card for every bathroom, we use the same card structure to display information for each bathroom. This keeps the design consistent and makes the code easier to update and maintain.
+
+Another example is **separation of concerns**. Our `dashboardData.ts` and `adminData.ts` files handle database queries and organize information for the user and admin dashboards. Keeping database operations separate from the user interface makes our code easier to understand and maintain, especially when multiple team members are working on different features.
 
 Although these are broader software design approaches, they share the same goal of making software easier to develop and maintain.
 
@@ -66,7 +68,7 @@ Before learning about design patterns, I mainly focused on getting my code to wo
 
 Working on a team project has helped me see why these concepts matter. As a project grows, having a clear structure becomes more important. Design patterns give developers a starting point for solving problems without having to reinvent the wheel every time.
 
-Moving forward, I hope to apply what I learned about design patterns to future projects and become better at writing clean, organized, and reusable code.
+I hope to apply what I learned about design patterns to future projects and become better at writing clean, organized, and reusable code.
 
 ---
 
