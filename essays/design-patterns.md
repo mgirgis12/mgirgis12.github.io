@@ -14,7 +14,7 @@ labels:
 <img class="img-fluid mx-auto d-block mb-4"
      src="../img/design-patterns.png"
      alt="Software design patterns and reusable building blocks"
-     style="width: 75%; border-radius: 8px;">
+     style="width: 90%; border-radius: 8px;">
 
 Imagine building a house without a blueprint. You might eventually figure out where everything belongs, but it would take more time, and you would probably make unnecessary mistakes along the way. Software development works in a similar way. Instead of starting from scratch every time we face a problem, we can use solutions that other developers have already found effective. These solutions are known as design patterns.
 
