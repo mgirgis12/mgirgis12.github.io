@@ -10,13 +10,16 @@ labels:
   - ICS 314
 ---
 
+<img class="img-fluid rounded mx-auto d-block mb-4" src="../img/ai-reflection.png" alt="AI in Software Engineering" style="width: 100%; max-width: 850px;">
 ## I. Introduction
 
 Artificial intelligence has become an important part of education, especially in software engineering. It can help students understand difficult concepts, learn new technologies, and solve coding problems. However, I believe it is important to understand the information AI provides instead of depending on it for everything.
 
 Throughout ICS 314, the main AI tool I used was ChatGPT. I used it as an additional resource when I needed help understanding concepts, writing code, fixing errors, or organizing my thoughts.
 
-As someone who is bilingual, I sometimes find it difficult to understand certain technical terms or complicated instructions in English. Sometimes I understand the concept itself, but the way it is explained makes it more difficult. AI helped me by explaining things in simpler words and breaking down instructions into smaller steps. However, I also wanted to challenge myself and improve my programming skills independently.
+As someone who is **bilingual**, I sometimes find it difficult to understand certain technical terms or complicated instructions in English. Sometimes I understand the concept itself, but the way it is explained makes it more difficult. AI helped me by explaining things in simpler words and breaking down instructions into smaller steps. However, I also wanted to challenge myself and improve my programming skills independently.
+
+---
 
 ## II. Personal Experience with AI
 
@@ -30,7 +33,7 @@ I found that following the course tutorials and practicing independently helped 
 
 I used ChatGPT to help me prepare for practice quizzes. Sometimes I had difficulty understanding what a question was asking, especially when it included unfamiliar technical terms.
 
-An example of a prompt I would use is:
+**Example prompt:**
 
 > Explain this question in simple words and show me a similar example.
 
@@ -48,7 +51,7 @@ I used ChatGPT to help organize my thoughts and improve the clarity of some of m
 
 For example, while working on my Design Patterns essay, I used AI to help explain design patterns and connect them to our final project.
 
-An example of a prompt is:
+**Example prompt:**
 
 > Help me explain the design patterns we actually used in our project using simple English.
 
@@ -56,11 +59,11 @@ This was helpful because it made my explanations clearer and more organized. How
 
 ### 5. Final project
 
-My final project was Manoa Bathroom Finder, a website that helps students find bathrooms around UH Manoa, view ratings, leave reviews, and report cleanliness issues.
+My final project was **Manoa Bathroom Finder**, a website that helps students find bathrooms around UH Manoa, view ratings, leave reviews, and report cleanliness issues.
 
 During the project, I used ChatGPT when I needed help understanding certain parts of the code or solving technical problems. For example, I used AI to help understand how our admin dashboard retrieved information about bathrooms, reviews, requests, and users using Prisma.
 
-An example of a prompt is:
+**Example prompt:**
 
 > Explain how this admin dashboard code retrieves information from the database using Prisma.
 
@@ -72,7 +75,7 @@ Throughout ICS 314, we worked with several technologies, including TypeScript, R
 
 When I had difficulty understanding a concept from the course materials, I sometimes used ChatGPT for an additional explanation.
 
-An example of a prompt is:
+**Example prompt:**
 
 > Explain how Prisma works with a database in simple words and give me an example.
 
@@ -98,7 +101,7 @@ Although AI can help organize a question, I think learning how to communicate te
 
 I occasionally used ChatGPT when I needed additional coding examples. Sometimes seeing another example helped me understand a concept better than reading a definition.
 
-An example of a prompt is:
+**Example prompt:**
 
 > Show me a simple example of how to use a Set to check for duplicate values in TypeScript.
 
@@ -110,7 +113,7 @@ However, AI examples were sometimes more complicated than necessary. I occasiona
 
 One of the most helpful ways I used AI was to explain existing code. Sometimes I understood the overall purpose of a function but did not understand what every line was doing.
 
-An example of a prompt is:
+**Example prompt:**
 
 > Explain this code line by line and tell me what each part does.
 
@@ -122,7 +125,7 @@ The disadvantage was that AI sometimes provided very long explanations. I would 
 
 I used ChatGPT to help me write code when I was stuck or unsure how to implement certain features. For example, when working with React, Next.js, and Prisma, AI helped me understand how to structure different parts of my code.
 
-An example of a prompt is:
+**Example prompt:**
 
 > Help me implement this feature and explain how the code works.
 
@@ -134,7 +137,7 @@ However, the generated code did not always work with my existing project. Someti
 
 I used ChatGPT to help make my code documentation clearer and easier to understand. Being bilingual, I sometimes understand what the code does but have difficulty explaining it clearly in English.
 
-An example of a prompt is:
+**Example prompt:**
 
 > Help me document this function using simple and clear English.
 
@@ -148,7 +151,7 @@ Quality assurance was another area where I found AI helpful. Throughout ICS 314,
 
 When I encountered errors, I sometimes provided ChatGPT with the error message and asked for help understanding it.
 
-Examples of prompts include:
+**Example prompts:**
 
 > Explain what this ESLint error means and how I can fix it.
 
@@ -164,13 +167,15 @@ I also used AI to help understand assignment instructions, Git commands, and Mar
 
 For example, when working with GitHub branches, I sometimes needed help understanding which commands to use.
 
-An example of a prompt is:
+**Example prompt:**
 
 > Explain how to create a Git branch, commit my changes, and push them to GitHub.
 
 This helped me become more comfortable with Git and the software development process.
 
 AI was also helpful when assignment instructions were long or included unfamiliar technical terms. Breaking the instructions into smaller steps made them easier to follow. However, I always needed to refer back to the original assignment requirements to make sure I was completing everything correctly.
+
+---
 
 ## III. Impact on Learning and Understanding
 
@@ -180,7 +185,9 @@ It also helped me improve my coding and problem-solving skills by explaining err
 
 However, I realized that using AI too much could negatively affect my learning. If I simply copied code without understanding it, I would have difficulty explaining it or fixing it later.
 
-I believe AI is most useful when it helps me understand the material rather than simply providing an answer. Practicing independently is still important because it helps me develop confidence in my own abilities.
+**I believe AI is most useful when it helps me understand the material rather than simply providing an answer.** Practicing independently is still important because it helps me develop confidence in my own abilities.
+
+---
 
 ## IV. Practical Applications
 
@@ -192,6 +199,8 @@ These experiences showed me that AI can be useful in different areas of technolo
 
 However, developers are still responsible for making sure their code is accurate, secure, and reliable. AI can provide suggestions, but it cannot replace the knowledge and judgment of a software engineer.
 
+---
+
 ## V. Challenges and Opportunities
 
 One of the biggest challenges I experienced when using AI was that it did not always provide accurate answers. Sometimes it generated code that looked correct but did not work with my project.
@@ -201,6 +210,8 @@ Another challenge was that AI sometimes misunderstood the assignment instruction
 Despite these challenges, I think there are many opportunities to use AI in software engineering education. For example, professors could provide assignments where students review AI-generated code, identify mistakes, and explain how to improve it.
 
 This would help students understand the limitations of AI while also developing their programming and problem-solving skills.
+
+---
 
 ## VI. Comparative Analysis
 
@@ -214,6 +225,8 @@ However, I found that practicing independently helped me remember information be
 
 I think combining traditional teaching methods with AI is more effective than depending entirely on one approach. Students can learn the fundamentals through course materials and use AI as an additional resource when they need help.
 
+---
+
 ## VII. Future Considerations
 
 I believe AI will continue to become an important part of software engineering education. As AI tools improve, they may become better at understanding larger projects, identifying errors, and helping developers write more efficient code.
@@ -224,6 +237,8 @@ I think future software engineering courses should teach students how to write e
 
 AI could also make education more accessible for bilingual students and students who learn at different speeds. Having the ability to request simpler explanations or additional examples can make difficult subjects easier to understand.
 
+---
+
 ## VIII. Conclusion
 
 Overall, AI was a helpful additional resource throughout my experience in ICS 314. It helped me understand difficult concepts, prepare for practice quizzes, write and document code, fix errors, and work on my final project.
@@ -233,3 +248,8 @@ As a bilingual student, I especially appreciated being able to ask for simpler e
 At the same time, I learned that AI is not always accurate and should not replace independent thinking. Understanding, reviewing, and testing the information provided by AI are important parts of using it responsibly.
 
 I believe the best way to integrate AI into software engineering education is to use it alongside traditional teaching methods. AI should support students in their learning while still allowing them to develop the knowledge, confidence, and skills they need to become independent software engineers.
+---
+
+<p class="text-center text-muted" style="font-size: 12px;">
+  <em>Cover image generated using ChatGPT.</em>
+</p>
