@@ -248,6 +248,7 @@ As a bilingual student, I especially appreciated being able to ask for simpler e
 At the same time, I learned that AI is not always accurate and should not replace independent thinking. Understanding, reviewing, and testing the information provided by AI are important parts of using it responsibly.
 
 I believe the best way to integrate AI into software engineering education is to use it alongside traditional teaching methods. AI should support students in their learning while still allowing them to develop the knowledge, confidence, and skills they need to become independent software engineers.
+
 ---
 
 <p class="text-center text-muted" style="font-size: 12px;">
