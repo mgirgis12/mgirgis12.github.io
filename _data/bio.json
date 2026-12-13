@@ -6,7 +6,7 @@
     "email": "mgirgis@hawaii.edu",
     "phone": "",
     "website": "https://mgirgis12.github.io",
-    "summary": "I am a Computer Engineering student at the University of Hawaiʻi at Mānoa, expecting to graduate in December 2026. I am interested in hardware, embedded systems, AI security, cybersecurity, electrical systems, and software engineering. I enjoy learning how hardware and software work together to solve engineering problems.",
+    "summary": "I am a Computer Engineering student at the University of Hawaiʻi at Mānoa. My interests include electrical engineering, embedded systems, hardware design, industrial automation, AI security, cybersecurity, and software engineering. Through coursework, academic projects, and research, I have worked with programming, circuits, web development, and AI security testing. I also have work experience in electrical installations and completed two weeks of introductory PLC training.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -29,10 +29,16 @@
   },
   "interests": [
     {
+      "name": "Electrical Engineering"
+    },
+    {
       "name": "Embedded Systems"
     },
     {
-      "name": "Hardware Engineering"
+      "name": "Hardware Design"
+    },
+    {
+      "name": "Industrial Automation and Control Systems"
     },
     {
       "name": "AI Security"
@@ -41,24 +47,22 @@
       "name": "Cybersecurity"
     },
     {
-      "name": "Software Engineering"
-    },
-    {
-      "name": "Electrical Systems"
+      "name": "Software Engineering and Web Development"
     }
   ],
   "skills": [
     {
-      "name": "Programming Languages",
+      "name": "Programming — Coursework and Projects",
       "keywords": [
         "C",
         "C++",
         "TypeScript",
-        "SQL"
+        "SQL",
+        "Object-Oriented Programming"
       ]
     },
     {
-      "name": "Web Development",
+      "name": "Web Development — Academic Projects",
       "keywords": [
         "React",
         "Next.js",
@@ -68,7 +72,7 @@
       ]
     },
     {
-      "name": "Software and Tools",
+      "name": "Tools Used in Coursework and Research",
       "keywords": [
         "Git",
         "GitHub",
@@ -79,53 +83,38 @@
       ]
     },
     {
-      "name": "Hardware and Engineering",
+      "name": "Software Testing — Academic Projects",
       "keywords": [
-        "Circuit Design",
-        "Embedded Systems",
-        "Electrical Systems",
-        "Hardware Troubleshooting"
-      ]
-    },
-    {
-      "name": "Industrial Automation Fundamentals",
-      "keywords": [
-        "PLC Hardware",
-        "HMI",
-        "SCADA",
-        "ABB AC500",
-        "GE Fanuc PLCs"
-      ]
-    },
-    {
-      "name": "Security",
-      "keywords": [
-        "AI Security",
-        "LLM Security",
-        "RAG Security",
-        "Digital Forensics",
-        "Cybersecurity"
-      ]
-    },
-    {
-      "name": "Software Engineering",
-      "keywords": [
-        "Object-Oriented Programming",
-        "Database Systems",
-        "Software Testing",
         "Playwright",
-        "Version Control"
+        "Manual Testing",
+        "Linting",
+        "TypeScript Checks"
+      ]
+    },
+    {
+      "name": "AI Security Research",
+      "keywords": [
+        "LLM Jailbreak Testing",
+        "RAG Poisoning Experiments",
+        "AI Response Evaluation"
       ]
     }
   ],
   "education": [
     {
       "institution": "University of Hawaiʻi at Mānoa",
-      "area": "Computer Engineering — Expected graduation: December 2026",
+      "area": "Computer Engineering",
       "studyType": "B.S.",
       "startDate": "2021",
       "endDate": "2026",
       "courses": [
+        "Basic Circuit Analysis I and II",
+        "Signal and System Analysis",
+        "Microelectronic Circuits I and Lab",
+        "Physical Electronics",
+        "Engineering Electromagnetics I",
+        "Introduction to Digital Design",
+        "Digital Systems and Computer Design and Lab",
         "Software Engineering",
         "Database Systems",
         "Computer Forensics and Investigations"
@@ -147,12 +136,11 @@
       "website": "",
       "startDate": "2026-06",
       "endDate": "2026-06",
-      "summary": "Completed introductory training in PLCs and industrial automation systems.",
+      "summary": "Completed two weeks of introductory training in PLCs and industrial automation systems.",
       "highlights": [
-        "Learned the fundamentals of PLC hardware, HMI, and SCADA systems.",
+        "Learned introductory concepts in PLC hardware, HMI, and SCADA systems.",
         "Gained exposure to ABB AC500 and GE Fanuc PLC platforms.",
-        "Observed industrial networking and control system design concepts.",
-        "Assisted with technical learning activities related to automation projects."
+        "Observed industrial networking and control system design concepts."
       ]
     },
     {
