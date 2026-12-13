@@ -1,47 +1,170 @@
-/* Skyblue Theme: modifies the default theme to use blue in various places. */
+/* Warm gold theme inspired by the lighting in the profile photo. */
 
-/* Use Open Sans as the default font. */
 @import url("https://fonts.googleapis.com/css?family=Open+Sans:300,400,500,700|Source+Code+Pro:300,400,500,700");
 @import url("https://fonts.googleapis.com/css?family=Rubik:300,400,500,700");
 
-/* See https://getbootstrap.com/docs/5.2/customize/css-variables/#root-variables for variables to override. */
 :root {
-  --tf-blue1: #076db3;
-  --tf-blue2: #1b6fa9;
-  --tf-blue3: #2f8ed0;
-  --tf-blue4: #bde3f0;
+  --tf-gold: #8a651f;
+  --tf-gold-dark: #684a14;
+  --tf-gold-light: #d8c59e;
+  --tf-ivory: #faf7f0;
+  --tf-cream: #f0e8d8;
+  --tf-charcoal: #252525;
+
   --bs-font-sans-serif: "Open Sans", sans-serif;
-  --bs-link-color: var(--tf-blue1);
-  --tf-pill-bg: var(--tf-blue3);
-  --tf-icon-fill: var(--tf-blue1);
-  --tf-icon-hover: var(--tf-blue3);
-  --tf-page-bg-color: var(--bs-white);
-  --tf-footer-bg-color: var(--tf-blue4);
-  --tf-projects-bg-color: var(--tf-blue4);
+  --bs-body-color: var(--tf-charcoal);
+  --bs-body-bg: var(--tf-ivory);
+  --bs-link-color: var(--tf-gold);
+  --bs-link-hover-color: var(--tf-gold-dark);
+
+  --tf-pill-bg: var(--tf-gold);
+  --tf-icon-fill: var(--tf-gold);
+  --tf-icon-hover: var(--tf-gold-dark);
+  --tf-page-bg-color: var(--tf-ivory);
+  --tf-footer-bg-color: var(--tf-cream);
+  --tf-projects-bg-color: var(--tf-cream);
 }
 
-h1,h2,h3,h4,h5 {
-  color: var(--tf-blue1);
-  font-family: Rubik;
+body {
+  color: var(--tf-charcoal);
+  background-color: var(--tf-ivory);
 }
 
-/* Format social media icons */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--tf-gold);
+  font-family: "Rubik", sans-serif;
+}
+
+a {
+  color: var(--tf-gold);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--tf-gold-dark);
+  text-decoration: underline;
+}
+
+/* Navigation */
+
+.navbar {
+  background-color: var(--tf-ivory) !important;
+  border-bottom: 1px solid var(--tf-gold-light);
+}
+
+.navbar-brand,
+.navbar-brand:hover {
+  color: var(--tf-charcoal);
+}
+
+.navbar .nav-link {
+  color: #5c5140;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--tf-gold-dark);
+}
+
+/* Social icons */
+
 .tf-social {
   display: inline-block;
-  fill: var(--tf-blue1);
+  fill: var(--tf-icon-fill);
   height: 1.5em;
-  vertical-align: -.1em;
   width: 1.5em;
-  transition: 0.2s;
+  vertical-align: -0.1em;
+  transition: fill 0.2s ease;
 }
 
 .tf-social:hover {
   fill: var(--tf-icon-hover);
 }
 
-a {
+/* Profile photo */
+
+.rounded-circle {
+  border: 2px solid var(--tf-gold-light);
+}
+
+/* Project and essay cards */
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #ded4c2;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(65, 48, 20, 0.05);
+}
+
+.card-title,
+.card-title a {
+  color: var(--tf-gold);
+}
+
+.card-title a:hover {
+  color: var(--tf-gold-dark);
+}
+
+.card-footer {
+  background-color: #f8f4ec;
+  border-top: 1px solid #ded4c2;
+}
+
+/* Topic badges */
+
+.badge {
+  color: #ffffff;
+  background-color: var(--tf-pill-bg) !important;
+}
+
+/* Read More buttons */
+
+.btn-outline-dark,
+.btn-outline-primary,
+.btn-primary {
+  --bs-btn-color: var(--tf-gold-dark);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: var(--tf-gold);
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: var(--tf-gold-dark);
+  --bs-btn-hover-border-color: var(--tf-gold-dark);
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: var(--tf-gold-dark);
+  --bs-btn-active-border-color: var(--tf-gold-dark);
+  --bs-btn-focus-shadow-rgb: 138, 101, 31;
+  border-radius: 8px;
+}
+
+.btn:hover {
   text-decoration: none;
 }
+
+/* Dividers and footer */
+
+hr {
+  border-color: var(--tf-gold-light);
+  opacity: 1;
+}
+
+footer {
+  background-color: var(--tf-footer-bg-color);
+}
+
+/* Keyboard navigation */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--tf-gold);
+  outline-offset: 4px;
+}
+
+/* Mobile navigation */
 
 @media (max-width: 500px) {
   .navbar-brand {
@@ -51,10 +174,4 @@ a {
   .navbar-brand-mobile {
     display: inline;
   }
-}
-
-.rounded-circle {
-  border-color: var(--tf-blue1);
-  border-style: solid;
-  border-width: 1px;
 }
