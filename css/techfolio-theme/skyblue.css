@@ -175,3 +175,20 @@ button:focus-visible {
     display: inline;
   }
 }
+
+/* Social icon colors */
+.tf-social {
+  fill: #076db3;
+}
+
+a[href*="github.com"] .tf-social {
+  fill: #24292f;
+}
+
+a[href*="linkedin.com"] .tf-social {
+  fill: #0a66c2;
+}
+
+a:hover .tf-social {
+  opacity: 0.75;
+}
