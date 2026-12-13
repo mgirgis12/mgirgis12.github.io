@@ -3,7 +3,7 @@ layout: project
 type: project
 image: img/manoa-bathroom-finder-square.png
 title: "Manoa Bathroom Finder"
-date: 2026-12-12
+date: 2026-12-13
 published: true
 labels:
   - TypeScript
@@ -20,7 +20,7 @@ Manoa Bathroom Finder is a web application that I worked on with three teammates
 
 Users can browse a restroom directory, view locations on a map, read reviews, and check details such as accessibility and opening hours. Signed-in users can save favorites, write reviews, and suggest corrections. Administrators review submissions and manage restroom information.
 
-<img class="img-fluid rounded mb-3" src="/img/restroom-details.png" alt="Manoa Bathroom Finder restroom details page">
+<img class="img-fluid rounded mx-auto d-block mb-3" src="/img/restroom-details.png" alt="Manoa Bathroom Finder restroom details page showing opening hours, accessibility, and amenities" style="width: 100%; max-width: 850px; height: auto;">
 
 *The restroom details page brings information about a campus restroom into one place.*
 
@@ -28,11 +28,11 @@ Users can browse a restroom directory, view locations on a map, read reviews, an
 
 We built the app with Next.js, React, and TypeScript. The app stores its data in PostgreSQL and uses Prisma to work with the database. We also used Bootstrap for the interface and Leaflet for the campus map.
 
-The directory lets users browse campus restrooms and narrow down their choices. Each restroom has a details page where users can learn more about it.
+The directory lets users browse campus restrooms and narrow down their choices using search and filters. Each restroom has a details page where users can learn more about it.
 
-<img class="img-fluid rounded mb-3" src="/img/directory.png" alt="Manoa Bathroom Finder restroom directory">
+<img class="img-fluid rounded mx-auto d-block mb-3" src="/img/directory.png" alt="Manoa Bathroom Finder directory showing search, filters, and restroom listings" style="width: 100%; max-width: 850px; height: auto;">
 
-*The directory helps users browse the restrooms available on campus.*
+*The directory helps users find restrooms by building, floor, restroom type, accessibility, and amenities.*
 
 ## My Contribution
 
@@ -42,9 +42,9 @@ During the final milestone, I worked on favorites, opening hours, and an admin-o
 
 For the correction form, I worked on filling in the existing restroom information and sending suggested changes to the admin review queue. I also helped improve the admin request preview and the navigation count for pending requests.
 
-<img class="img-fluid rounded mb-3" src="/img/detail-contribute.png" alt="Buttons for writing a review or suggesting a correction on the restroom details page">
+<img class="img-fluid rounded mx-auto d-block mb-3" src="/img/detail-contribute.png" alt="Expanded correction form with existing restroom information and a button to submit changes for administrator approval" style="width: 100%; max-width: 850px; height: auto;">
 
-*Users can start a review or suggest a correction from the restroom details page.*
+*Users can suggest corrections to restroom information for an administrator to review.*
 
 ## Challenges
 
