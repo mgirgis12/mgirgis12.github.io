@@ -3,20 +3,23 @@ title: Resume
 layout: home
 ---
 
+<!-- Resume background and page container -->
 <div style="background-color: var(--tf-page-bg-color)" class="bg-gradient py-3">
   <div class="container">
 
+    <!-- Name at the top of the resume -->
     <div class="row">
       <div class="col">
         <h1 class="display-4 text-center">{{ site.data.bio.basics.name }}</h1>
       </div>
     </div>
 
+    <!-- Contact information and social links -->
     <div class="row">
-      <div class="col">
+      <div class="col-md-6">
         {% capture url %}{{ site.data.bio.basics.website }}{% endcapture %}
         {% capture label %}{{ site.data.bio.basics.website | remove: "http://" | remove: "https://" }}{% endcapture %}
-        <p class="mb-1">{% include about/social.html url=url name='house' label=label %} </p>
+        <p class="mb-1">{% include about/social.html url=url name='house' label=label %}</p>
 
         {% capture url %}mailto:{{ site.data.bio.basics.email }}{% endcapture %}
         {% capture label %}{{ site.data.bio.basics.email }}{% endcapture %}
@@ -29,78 +32,93 @@ layout: home
           <p class="mb-1">{% include about/social.html url=url name=name label=label %}</p>
         {% endfor %}
       </div>
-      <div class="col">
-        <p class="mb-1 text-end">{{ site.data.bio.basics.location.address }}</p>
-        <p class="mb-1 text-end">{{ site.data.bio.basics.location.city }}, {{ site.data.bio.basics.location.region }} {{ site.data.bio.basics.location.postalCode }} {{ site.data.bio.basics.location.countryCode }}</p>
-        <p class="mb-1 text-end">{{ site.data.bio.basics.phone }}</p>
+
+      <!-- Location and phone number, when provided -->
+      <div class="col-md-6 text-md-end">
+        {% if site.data.bio.basics.location.address != blank %}
+          <p class="mb-1">{{ site.data.bio.basics.location.address }}</p>
+        {% endif %}
+
+        <p class="mb-1">
+          {{ site.data.bio.basics.location.city }},
+          {{ site.data.bio.basics.location.region }}
+          {{ site.data.bio.basics.location.postalCode }}
+          {{ site.data.bio.basics.location.countryCode }}
+        </p>
+
+        {% if site.data.bio.basics.phone != blank %}
+          <p class="mb-1">{{ site.data.bio.basics.phone }}</p>
+        {% endif %}
       </div>
     </div>
 
-    <div class="row pt-4 align-items-center">
+    <!-- Interests, separated by commas -->
+    {% if site.data.bio.interests.size > 0 %}
+    <div class="row pt-4 align-items-start">
       <div class="col-lg-3">
         <h1 class="display-6 text-start m-0">Interests</h1>
       </div>
       <div class="col-lg-9">
-        <p class="m-0">
-          {% for entry in site.data.bio.interests %}
-          {{ entry.name }}
-          <!-- Unfortunately the following must all be on a single line so that there are no spaces before the commas. -->
-          {% if entry.keywords and entry.keywords.size > 0 %}({% for keyword in entry.keywords %}{{ keyword }}{% if forloop.last != true %},{% endif %}{% endfor %}){% endif %}{% if forloop.last != true %}, {% endif %}
-          {% endfor %}
-        </p>
+        <p class="m-0">{{ site.data.bio.interests | map: "name" | join: ", " }}</p>
       </div>
     </div>
+    {% endif %}
 
-    {% if site.data.bio.skills %}
-    <div class="row pt-4 align-items-center">
+    <!-- Skills grouped by category -->
+    {% if site.data.bio.skills.size > 0 %}
+    <div class="row pt-4 align-items-start">
       <div class="col-lg-3">
         <h1 class="display-6 text-start m-0">Skills</h1>
       </div>
       <div class="col-lg-9">
         {% for entry in site.data.bio.skills %}
-          <p class="m-0">
+          <p class="mb-1">
             <b>{{ entry.name }}:</b>
-              {% for keyword in entry.keywords %}
-                {{ keyword }}{% if forloop.last != true %}, {% endif %}
-              {% endfor %}
+            {{ entry.keywords | join: ", " }}
           </p>
         {% endfor %}
       </div>
     </div>
     {% endif %}
 
-    {% if site.data.bio.education %}
+    <!-- Schools, degrees, and relevant coursework -->
+    {% if site.data.bio.education.size > 0 %}
     <div class="row pt-4 align-items-start">
       <div class="col-lg-3">
         <h1 class="display-6 text-start m-0">Education</h1>
       </div>
       <div class="col-lg-9">
         {% for entry in site.data.bio.education %}
-          <div class="row mb-3">
-            <div class="col-9">
-              <p class="m-0"><b>{{ entry.institution }}</b></p>
-              <p class="m-0">{{ entry.studyType }}, {{ entry.area }}</p>
-              {% if entry.courses %}
-                <ul>
-                  {% for course in entry.courses %}
-                    <li>{{ course }}</li>
-                  {% endfor %}
-                </ul>
+        <div class="row mb-3">
+          <div class="col-md-9">
+            <p class="m-0"><b>{{ entry.institution }}</b></p>
+            <p class="m-0">{{ entry.studyType }}{% if entry.area != blank %}, {{ entry.area }}{% endif %}</p>
+
+            {% if entry.courses.size > 0 %}
+            <ul class="mt-1">
+              {% for course in entry.courses %}
+                <li>{{ course }}</li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+          </div>
+
+          <!-- Education dates displayed as years -->
+          <div class="col-md-3">
+            <p class="m-0 text-md-end">
+              {% if entry.startDate != blank %}
+                {{ entry.startDate | slice: 0, 4 }}
               {% endif %}
-            </div>
-          <div class="col-3">
-            <p class="m-0 text-end">
-              {% if entry.startDate %}
-                {{ entry.startDate | slice: 0,4 }}
+
+              {% if entry.startDate != blank and entry.endDate != blank and entry.startDate != entry.endDate %}
+                &ndash;
               {% endif %}
-              {% if entry.startDate and entry.startDate != '' and entry.endDate and entry.endDate != '' %}
-              -
-              {% endif %}
-              {% if entry.endDate %}
-                {% if entry.endDate != "Present" %}
-                  {{ entry.endDate | slice: 0,4 }}
+
+              {% if entry.endDate != blank and entry.endDate != entry.startDate %}
+                {% if entry.endDate == "Present" %}
+                  Present
                 {% else %}
-                  {{ entry.endDate }}
+                  {{ entry.endDate | slice: 0, 4 }}
                 {% endif %}
               {% endif %}
             </p>
@@ -111,111 +129,147 @@ layout: home
     </div>
     {% endif %}
 
-    {% if site.data.bio.work %}
+    <!-- Work experience and responsibilities -->
+    {% if site.data.bio.work.size > 0 %}
     <div class="row pt-4 align-items-start">
       <div class="col-lg-3">
         <h1 class="display-6 text-start m-0">Work</h1>
       </div>
       <div class="col-lg-9">
         {% for entry in site.data.bio.work %}
-          <div class="row mb-3">
-            <div class="col-9">
-              <p class="mb-0"><b>{{ entry.position }}, {{ entry.company }}</b></p>
-              <p class="mb-0"><a href="{{ entry.website }}">{{ entry.website | remove: "http://" | remove: "https://" }}</a></p>
+        <div class="row mb-4">
+          <div class="col-md-9">
+            <p class="mb-0"><b>{{ entry.position }}, {{ entry.company }}</b></p>
+
+            {% if entry.website != blank %}
+            <p class="mb-0">
+              <a href="{{ entry.website }}">{{ entry.website | remove: "http://" | remove: "https://" }}</a>
+            </p>
+            {% endif %}
+
+            {% if entry.summary != blank %}
               <p class="mb-0">{{ entry.summary }}</p>
-              {% if entry.highlights %}
-                <ul>
-                  {% for highlight in entry.highlights %}
-                    <li>{{ highlight }}</li>
-                  {% endfor %}
-                </ul>
+            {% endif %}
+
+            {% if entry.highlights.size > 0 %}
+            <ul class="mt-1">
+              {% for highlight in entry.highlights %}
+                <li>{{ highlight }}</li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+          </div>
+
+          <!-- Work dates show months when available and avoid repeating identical dates -->
+          <div class="col-md-3">
+            <p class="m-0 text-md-end">
+              {% if entry.startDate != blank %}
+                {% if entry.startDate.size >= 7 %}
+                  {% assign start_date = entry.startDate | slice: 0, 7 | append: "-01" %}
+                  {{ start_date | date: "%B %Y" }}
+                {% else %}
+                  {{ entry.startDate }}
+                {% endif %}
               {% endif %}
-            </div>
-            <div class="col-3">
-              <p class="m-0 text-end">
-                {% if entry.startDate %}
-                  {{ entry.startDate | slice: 0,4 }}
-                {% endif %}
-                {% if entry.startDate and entry.startDate != '' and entry.endDate and entry.endDate != '' %}
-                -
-                {% endif %}
-                {% if entry.endDate %}
-                {% if entry.endDate != "Present" %}
-                  {{ entry.endDate | slice: 0,4 }}
+
+              {% if entry.startDate != blank and entry.endDate != blank and entry.startDate != entry.endDate %}
+                &ndash;
+              {% endif %}
+
+              {% if entry.endDate != blank and entry.endDate != entry.startDate %}
+                {% if entry.endDate == "Present" %}
+                  Present
+                {% elsif entry.endDate.size >= 7 %}
+                  {% assign end_date = entry.endDate | slice: 0, 7 | append: "-01" %}
+                  {{ end_date | date: "%B %Y" }}
                 {% else %}
                   {{ entry.endDate }}
                 {% endif %}
               {% endif %}
-              </p>
-            </div>
+            </p>
           </div>
+        </div>
         {% endfor %}
       </div>
     </div>
     {% endif %}
 
-    {% if site.data.bio.volunteer %}
-      <div class="row pt-4 align-items-start">
-        <div class="col-lg-3">
-          <h1 class="display-6 text-start m-0">Activities</h1>
-        </div>
-        <div class="col-lg-9">
-          {% for entry in site.data.bio.volunteer %}
-          <div class="row mb-3">
-            <div class="col-9">
-              <p class="mb-0"><b>{{ entry.position }}{% if entry.organization %}, {{ entry.organization }}{% endif %}</b></p>
-              <p class="mb-0"><a href="{{ entry.website }}">{{ entry.website | remove: "http://" | remove: "https://" }}</a></p>
-              <p class="mb-0">{{ entry.summary }}</p>
-              {% if entry.highlights %}
-                <ul>
-                {% for highlight in entry.highlights %}
-                  <li>{{ highlight }}</li>
-                {% endfor %}
-              </ul>
-              {% endif %}
-            </div>
-            <div class="col-3">
-              <p class="m-0 text-end">
-                {% if entry.startDate %}
-                  {{ entry.startDate | slice: 0,4 }}
-                {% endif %}
-                {% if entry.startDate and entry.startDate != '' and entry.endDate and entry.endDate != '' %}
-                -
-                {% endif %}
-                {% if entry.endDate %}
-                  {% if entry.endDate != "Present" %}
-                    {{ entry.endDate | slice: 0,4 }}
-                  {% else %}
-                    {{ entry.endDate }}
-                  {% endif %}
-                {% endif %}
-              </p>
-            </div>
-          </div>
-          {% endfor %}
-        </div>
+    <!-- Activities appear only when entries are available -->
+    {% if site.data.bio.volunteer.size > 0 %}
+    <div class="row pt-4 align-items-start">
+      <div class="col-lg-3">
+        <h1 class="display-6 text-start m-0">Activities</h1>
       </div>
+      <div class="col-lg-9">
+        {% for entry in site.data.bio.volunteer %}
+        <div class="row mb-3">
+          <div class="col-md-9">
+            <p class="mb-0">
+              <b>{{ entry.position }}{% if entry.organization != blank %}, {{ entry.organization }}{% endif %}</b>
+            </p>
+
+            {% if entry.website != blank %}
+            <p class="mb-0">
+              <a href="{{ entry.website }}">{{ entry.website | remove: "http://" | remove: "https://" }}</a>
+            </p>
+            {% endif %}
+
+            {% if entry.summary != blank %}
+              <p class="mb-0">{{ entry.summary }}</p>
+            {% endif %}
+
+            {% if entry.highlights.size > 0 %}
+            <ul>
+              {% for highlight in entry.highlights %}
+                <li>{{ highlight }}</li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+          </div>
+
+          <!-- Activity dates displayed as years -->
+          <div class="col-md-3">
+            <p class="m-0 text-md-end">
+              {% if entry.startDate != blank %}
+                {{ entry.startDate | slice: 0, 4 }}
+              {% endif %}
+
+              {% if entry.startDate != blank and entry.endDate != blank and entry.startDate != entry.endDate %}
+                &ndash;
+              {% endif %}
+
+              {% if entry.endDate != blank and entry.endDate != entry.startDate %}
+                {% if entry.endDate == "Present" %}
+                  Present
+                {% else %}
+                  {{ entry.endDate | slice: 0, 4 }}
+                {% endif %}
+              {% endif %}
+            </p>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
     {% endif %}
 
-    {% if site.data.bio.awards %}
+    <!-- Awards appear only when entries are available -->
+    {% if site.data.bio.awards.size > 0 %}
     <div class="row pt-4 align-items-start">
       <div class="col-lg-3">
         <h1 class="display-6 text-start m-0">Awards</h1>
       </div>
-
       <div class="col-lg-9">
-      {% for entry in site.data.bio.awards %}
+        {% for entry in site.data.bio.awards %}
         <div class="row mb-3">
-          <div class="col-9">
+          <div class="col-md-9">
             <p class="mb-0">
-              <b>{{ entry.title }}</b>, {{ entry.awarder }}
+              <b>{{ entry.title }}</b>{% if entry.awarder != blank %}, {{ entry.awarder }}{% endif %}
             </p>
             <p class="mb-0">{{ entry.summary }}</p>
           </div>
-          <div class="col-3">
-            <p class="m-0 text-end">
-              {{ entry.date}}
-            </p>
+          <div class="col-md-3">
+            <p class="m-0 text-md-end">{{ entry.date }}</p>
           </div>
         </div>
         {% endfor %}
@@ -223,23 +277,24 @@ layout: home
     </div>
     {% endif %}
 
-    {% if site.data.bio.references %}
-    <div class="row pt-4 align-items-center">
+    <!-- References or availability statement -->
+    {% if site.data.bio.references.size > 0 %}
+    <div class="row pt-4 align-items-start">
       <div class="col-lg-3">
         <h1 class="display-6 text-start m-0">References</h1>
       </div>
-
       <div class="col-lg-9">
-        <p class="m-0">
-          {% for entry in site.data.bio.references %}
-            {{ entry.name }}
-            {% if entry.reference and entry.reference.size > 0 %}
-              <em>{{ entry.reference }}</em>
-            {% endif %}
-          {% endfor %}
+        {% for entry in site.data.bio.references %}
+        <p class="mb-1">
+          {{ entry.name }}
+          {% if entry.reference != blank %}
+            <em>{{ entry.reference }}</em>
+          {% endif %}
         </p>
+        {% endfor %}
       </div>
     </div>
     {% endif %}
+
   </div>
 </div>
