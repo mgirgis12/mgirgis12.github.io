@@ -92,12 +92,14 @@
       ]
     },
     {
-      "name": "AI Security Research",
-      "keywords": [
-        "LLM Jailbreak Testing",
-        "AI Response Evaluation"
-      ]
-    }
+  "name": "AI Security — Academic Projects",
+  "keywords": [
+    "LLM Jailbreak Testing",
+    "RAG Document Poisoning Experiments",
+    "AI Response Evaluation",
+    "Experiment Documentation"
+  ]
+}
   ],"education": [
   {
     "institution": "University of Hawaiʻi at Mānoa",
