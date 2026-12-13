@@ -35,7 +35,7 @@ layout: home
 
       <!-- Location and phone number, when provided -->
       <div class="col-md-6 text-md-end">
-        {% if site.data.bio.basics.location.address != blank %}
+        {% if site.data.bio.basics.location.address and site.data.bio.basics.location.address != "" %}
           <p class="mb-1">{{ site.data.bio.basics.location.address }}</p>
         {% endif %}
 
@@ -46,7 +46,7 @@ layout: home
           {{ site.data.bio.basics.location.countryCode }}
         </p>
 
-        {% if site.data.bio.basics.phone != blank %}
+        {% if site.data.bio.basics.phone and site.data.bio.basics.phone != "" %}
           <p class="mb-1">{{ site.data.bio.basics.phone }}</p>
         {% endif %}
       </div>
@@ -92,7 +92,7 @@ layout: home
         <div class="row mb-3">
           <div class="col-md-9">
             <p class="m-0"><b>{{ entry.institution }}</b></p>
-            <p class="m-0">{{ entry.studyType }}{% if entry.area != blank %}, {{ entry.area }}{% endif %}</p>
+            <p class="m-0">{{ entry.studyType }}{% if entry.area and entry.area != "" %}, {{ entry.area }}{% endif %}</p>
 
             {% if entry.courses.size > 0 %}
             <ul class="mt-1">
@@ -106,15 +106,15 @@ layout: home
           <!-- Education dates displayed as years -->
           <div class="col-md-3">
             <p class="m-0 text-md-end">
-              {% if entry.startDate != blank %}
+              {% if entry.startDate and entry.startDate != "" %}
                 {{ entry.startDate | slice: 0, 4 }}
               {% endif %}
 
-              {% if entry.startDate != blank and entry.endDate != blank and entry.startDate != entry.endDate %}
+              {% if entry.startDate and entry.startDate != "" and entry.endDate and entry.endDate != "" and entry.startDate != entry.endDate %}
                 &ndash;
               {% endif %}
 
-              {% if entry.endDate != blank and entry.endDate != entry.startDate %}
+              {% if entry.endDate and entry.endDate != "" and entry.endDate != entry.startDate %}
                 {% if entry.endDate == "Present" %}
                   Present
                 {% else %}
@@ -141,17 +141,11 @@ layout: home
           <div class="col-md-9">
             <p class="mb-0"><b>{{ entry.position }}</b></p>
 
-            {% if entry.organization != blank %}
+            {% if entry.organization and entry.organization != "" %}
               <p class="mb-0">{{ entry.organization }}</p>
             {% endif %}
 
-            {% if entry.website != blank %}
-            <p class="mb-0">
-              <a href="{{ entry.website }}">View project website</a>
-            </p>
-            {% endif %}
-
-            {% if entry.summary != blank %}
+            {% if entry.summary and entry.summary != "" %}
               <p class="mb-0">{{ entry.summary }}</p>
             {% endif %}
 
@@ -186,13 +180,13 @@ layout: home
           <div class="col-md-9">
             <p class="mb-0"><b>{{ entry.position }}, {{ entry.company }}</b></p>
 
-            {% if entry.website != blank %}
+            {% if entry.website and entry.website != "" %}
             <p class="mb-0">
               <a href="{{ entry.website }}">{{ entry.website | remove: "http://" | remove: "https://" }}</a>
             </p>
             {% endif %}
 
-            {% if entry.summary != blank %}
+            {% if entry.summary and entry.summary != "" %}
               <p class="mb-0">{{ entry.summary }}</p>
             {% endif %}
 
@@ -208,7 +202,7 @@ layout: home
           <!-- Work dates show months when available -->
           <div class="col-md-3">
             <p class="m-0 text-md-end">
-              {% if entry.startDate != blank %}
+              {% if entry.startDate and entry.startDate != "" %}
                 {% if entry.startDate.size >= 7 %}
                   {% assign start_date = entry.startDate | slice: 0, 7 | append: "-01" %}
                   {{ start_date | date: "%B %Y" }}
@@ -217,11 +211,11 @@ layout: home
                 {% endif %}
               {% endif %}
 
-              {% if entry.startDate != blank and entry.endDate != blank and entry.startDate != entry.endDate %}
+              {% if entry.startDate and entry.startDate != "" and entry.endDate and entry.endDate != "" and entry.startDate != entry.endDate %}
                 &ndash;
               {% endif %}
 
-              {% if entry.endDate != blank and entry.endDate != entry.startDate %}
+              {% if entry.endDate and entry.endDate != "" and entry.endDate != entry.startDate %}
                 {% if entry.endDate == "Present" %}
                   Present
                 {% elsif entry.endDate.size >= 7 %}
@@ -250,7 +244,7 @@ layout: home
         <div class="row mb-3">
           <div class="col-md-9">
             <p class="mb-0">
-              <b>{{ entry.title }}</b>{% if entry.awarder != blank %}, {{ entry.awarder }}{% endif %}
+              <b>{{ entry.title }}</b>{% if entry.awarder and entry.awarder != "" %}, {{ entry.awarder }}{% endif %}
             </p>
             <p class="mb-0">{{ entry.summary }}</p>
           </div>
@@ -273,7 +267,7 @@ layout: home
         {% for entry in site.data.bio.references %}
         <p class="mb-1">
           {{ entry.name }}
-          {% if entry.reference != blank %}
+          {% if entry.reference and entry.reference != "" %}
             <em>{{ entry.reference }}</em>
           {% endif %}
         </p>
