@@ -177,18 +177,27 @@ button:focus-visible {
 }
 
 /* Social icon colors */
+/* Home */
 .tf-social {
-  fill: #076db3;
+  fill: #287a45;
 }
 
+/* Email */
+a[href^="mailto:"] .tf-social {
+  fill: #c0392b;
+}
+
+/* GitHub */
 a[href*="github.com"] .tf-social {
   fill: #24292f;
 }
 
+/* LinkedIn */
 a[href*="linkedin.com"] .tf-social {
   fill: #0a66c2;
 }
 
+/* Hover */
 a:hover .tf-social {
   opacity: 0.75;
 }
