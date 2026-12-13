@@ -121,11 +121,17 @@
     },
     {
       "institution": "Honolulu Community College",
-      "area": "Natural Science — Engineering",
-      "studyType": "Associate in Science",
+      "area": "Natural Sciences — Engineering Concentration",
+      "studyType": "Associate of Science",
       "startDate": "",
       "endDate": "2024",
-      "courses": []
+      "courses": [
+        "Calculus II, III, and IV",
+        "General Physics I and II with Labs",
+        "General Chemistry I and II",
+        "Programming for Engineers",
+        "Basic Circuit Analysis I"
+      ]
     }
   ],
   "work": [
@@ -185,7 +191,6 @@
       ]
     }
   ],
-  "volunteer": [],
   "references": [
     {
       "name": "Available upon request"
