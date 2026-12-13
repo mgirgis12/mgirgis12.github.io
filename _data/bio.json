@@ -6,7 +6,7 @@
     "email": "mgirgis@hawaii.edu",
     "phone": "",
     "website": "https://mgirgis12.github.io",
-    "summary": "I studied Computer Engineering at the University of Hawaiʻi at Mānoa. My academic work includes C++ applications, database APIs, web development, algorithms, and operating systems. I also worked on AI security research and electrical installations. I enjoy solving technical problems and understanding how hardware and software work together.",
+    "summary": "I studied Computer Engineering at the University of Hawaiʻi at Mānoa. My academic work includes C++ applications, database APIs, web development, algorithms, and operating systems. I also worked on academic AI security projects and electrical installations. I enjoy solving technical problems and understanding how hardware and software work together.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "name": "Tools Used in Coursework and Research",
+      "name": "Tools Used in Coursework and Projects",
       "keywords": [
         "Git",
         "GitHub",
@@ -92,34 +92,35 @@
       ]
     },
     {
-  "name": "AI Security — Academic Projects",
-  "keywords": [
-    "LLM Jailbreak Testing",
-    "RAG Document Poisoning Experiments",
-    "AI Response Evaluation",
-    "Experiment Documentation"
-  ]
-}
-  ],"education": [
-  {
-    "institution": "University of Hawaiʻi at Mānoa",
-    "area": "Computer Engineering",
-    "studyType": "B.S.",
-    "startDate": "2021",
-    "endDate": "2026",
-    "courses": [
-      "Relevant coursework: Circuit Analysis, Microelectronic Circuits, Digital Design, Signal and System Analysis, Software Engineering."
-    ]
-  },
-  {
-    "institution": "Honolulu Community College",
-    "area": "Natural Sciences — Engineering",
-    "studyType": "A.S.",
-    "startDate": "",
-    "endDate": "2024",
-    "courses": []
-  }
-],
+      "name": "AI Security — Academic Projects",
+      "keywords": [
+        "LLM Jailbreak Testing",
+        "RAG Document Poisoning Experiments",
+        "AI Response Evaluation",
+        "Experiment Documentation"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Hawaiʻi at Mānoa",
+      "area": "Computer Engineering",
+      "studyType": "B.S.",
+      "startDate": "2021",
+      "endDate": "2026",
+      "courses": [
+        "Relevant coursework: Circuit Analysis, Microelectronic Circuits, Digital Design, Signal and System Analysis, Software Engineering."
+      ]
+    },
+    {
+      "institution": "Honolulu Community College",
+      "area": "Natural Sciences — Engineering",
+      "studyType": "A.S.",
+      "startDate": "",
+      "endDate": "2024",
+      "courses": []
+    }
+  ],
   "work": [
     {
       "company": "UAC Builders",
@@ -132,20 +133,6 @@
         "Learned introductory concepts in PLC hardware, HMI, and SCADA systems.",
         "Gained exposure to ABB AC500 and GE Fanuc PLC platforms.",
         "Observed industrial networking and control system design concepts."
-      ]
-    },
-    {
-      "company": "University of Hawaiʻi",
-      "position": "AI Security Research Assistant",
-      "website": "",
-      "startDate": "2025-08",
-      "endDate": "2026-05",
-      "summary": "Conducted AI security research involving retrieval-augmented generation (RAG) systems and large language models.",
-      "highlights": [
-        "Evaluated AI behavior through document poisoning and jailbreaking techniques.",
-        "Worked in Linux research environments and managed experiments using Git.",
-        "Collaborated with a research team to analyze AI vulnerabilities and evaluate AI-generated responses.",
-        "Presented research findings through technical reports and presentations."
       ]
     },
     {
@@ -163,19 +150,58 @@
         "Collaborated with electricians and project teams to complete installations."
       ]
     },
-      {
-    "company": "Uber, Lyft, Spark Driver, and Amazon Flex",
-    "position": "Independent Driver",
-    "website": "",
-    "startDate": "2020",
-    "endDate": "Present",
-    "summary": "Provide rideshare and delivery services through multiple platforms.",
-    "highlights": [
-      "Communicate with passengers and customers.",
-      "Plan routes and adapt to traffic conditions.",
-      "Manage scheduling, pickups, and deliveries."
-    ]
-  }
+    {
+      "company": "Uber, Lyft, Spark Driver, and Amazon Flex",
+      "position": "Independent Driver",
+      "website": "",
+      "startDate": "2020",
+      "endDate": "Present",
+      "summary": "Provide rideshare and delivery services through multiple platforms.",
+      "highlights": [
+        "Communicate with passengers and customers.",
+        "Plan routes and adapt to traffic conditions.",
+        "Manage scheduling, pickups, and deliveries."
+      ]
+    }
+  ],
+  "academicProjects": [
+    {
+      "organization": "University of Hawaiʻi at Mānoa",
+      "position": "Manoa Bathroom Finder — Software Engineering Project",
+      "website": "https://manoa-bathroom-finder.github.io/",
+      "term": "Fall 2026",
+      "summary": "Worked with three teammates to build a campus restroom finder using Next.js, React, TypeScript, PostgreSQL, and Prisma.",
+      "highlights": [
+        "Worked on the restroom directory, details page, navigation, and favorites.",
+        "Added opening-hours support and review and correction forms.",
+        "Improved admin request previews and checked changes through manual testing and automated checks."
+      ]
+    },
+    {
+      "organization": "University of Hawaiʻi at Mānoa",
+      "position": "AI Security — Junior Project",
+      "website": "",
+      "term": "Fall 2025",
+      "summary": "Worked on an academic project exploring security weaknesses in large language models.",
+      "highlights": [
+        "Explored jailbreaking techniques and evaluated AI-generated responses.",
+        "Worked with teammates to document testing methods and observations.",
+        "Communicated project work through reports and presentations."
+      ]
+    },
+    {
+      "organization": "University of Hawaiʻi at Mānoa",
+      "position": "AI Security — Senior Project",
+      "website": "",
+      "term": "Spring 2026",
+      "summary": "Investigated document poisoning in retrieval-augmented generation (RAG) systems as part of an academic AI security project.",
+      "highlights": [
+        "Worked on setting up and running PoisonedRAG experiments in a Linux environment.",
+        "Tested how modified documents affected an AI tutor's responses.",
+        "Recorded experimental results and documented setup and debugging challenges.",
+        "Prepared explanations of project methods and findings."
+      ]
+    }
   ],
   "references": [
     {
