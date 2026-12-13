@@ -6,7 +6,7 @@
     "email": "mgirgis@hawaii.edu",
     "phone": "",
     "website": "https://mgirgis12.github.io",
-    "summary": "I am a Computer Engineering student at the University of Hawaii and expect to graduate in Fall 2026. I am interested in hardware, embedded systems, AI security, cybersecurity, electrical systems, and software engineering. I enjoy learning how hardware and software work together to solve engineering problems.",
+    "summary": "I am a Computer Engineering student at the University of Hawaiʻi at Mānoa, expecting to graduate in December 2026. I am interested in hardware, embedded systems, AI security, cybersecurity, electrical systems, and software engineering. I enjoy learning how hardware and software work together to solve engineering problems.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -23,11 +23,10 @@
       {
         "network": "linkedin",
         "username": "Mina Girgis",
-        "url": "https://www.linkedin.com/in/mgirgis1012"
+        "url": "https://www.linkedin.com/in/mgirgis1210/"
       }
     ]
   },
-
   "interests": [
     {
       "name": "Embedded Systems"
@@ -48,7 +47,6 @@
       "name": "Electrical Systems"
     }
   ],
-
   "skills": [
     {
       "name": "Programming Languages",
@@ -57,6 +55,16 @@
         "C++",
         "TypeScript",
         "SQL"
+      ]
+    },
+    {
+      "name": "Web Development",
+      "keywords": [
+        "React",
+        "Next.js",
+        "Bootstrap",
+        "PostgreSQL",
+        "Prisma"
       ]
     },
     {
@@ -80,6 +88,16 @@
       ]
     },
     {
+      "name": "Industrial Automation Fundamentals",
+      "keywords": [
+        "PLC Hardware",
+        "HMI",
+        "SCADA",
+        "ABB AC500",
+        "GE Fanuc PLCs"
+      ]
+    },
+    {
       "name": "Security",
       "keywords": [
         "AI Security",
@@ -95,86 +113,92 @@
         "Object-Oriented Programming",
         "Database Systems",
         "Software Testing",
+        "Playwright",
         "Version Control"
       ]
     }
   ],
-
   "education": [
     {
-      "institution": "University of Hawaii at Manoa",
-      "area": "Computer Engineering",
+      "institution": "University of Hawaiʻi at Mānoa",
+      "area": "Computer Engineering — Expected graduation: December 2026",
       "studyType": "B.S.",
-      "startDate": "",
-      "endDate": "Present",
+      "startDate": "2021",
+      "endDate": "2026",
       "courses": [
         "Software Engineering",
         "Database Systems",
-        "Computer Forensics and Investigations",
-        "Computer Engineering",
-        "Electrical and Computer Engineering"
+        "Computer Forensics and Investigations"
       ]
     },
     {
       "institution": "Honolulu Community College",
-      "area": "",
-      "studyType": "Associate Degree",
+      "area": "Natural Science — Engineering",
+      "studyType": "Associate in Science",
       "startDate": "",
       "endDate": "2024",
       "courses": []
     }
   ],
-
   "work": [
     {
       "company": "UAC Builders",
-      "position": "Engineering Intern",
+      "position": "PLC & Industrial Automation Intern",
       "website": "",
-      "startDate": "",
-      "endDate": "",
-      "summary": "Gained hands-on experience with industrial automation, electrical systems, and engineering equipment.",
+      "startDate": "2026-06",
+      "endDate": "2026-06",
+      "summary": "Completed introductory training in PLCs and industrial automation systems.",
       "highlights": [
-        "Worked with engineers on industrial automation and electrical systems",
-        "Gained exposure to PLC systems and industrial control equipment",
-        "Worked with GE Fanuc 90-30 and ABB AC500 systems",
-        "Learned about HMI systems used to monitor and control equipment",
-        "Assisted with hardware, communication, and system troubleshooting",
-        "Gained experience working with engineering documentation and electrical systems"
+        "Learned the fundamentals of PLC hardware, HMI, and SCADA systems.",
+        "Gained exposure to ABB AC500 and GE Fanuc PLC platforms.",
+        "Observed industrial networking and control system design concepts.",
+        "Assisted with technical learning activities related to automation projects."
+      ]
+    },
+    {
+      "company": "University of Hawaiʻi",
+      "position": "AI Security Research Assistant",
+      "website": "",
+      "startDate": "2025-08",
+      "endDate": "2026-05",
+      "summary": "Conducted AI security research involving retrieval-augmented generation (RAG) systems and large language models.",
+      "highlights": [
+        "Evaluated AI behavior through document poisoning and jailbreaking techniques.",
+        "Worked in Linux research environments and managed experiments using Git.",
+        "Collaborated with a research team to analyze AI vulnerabilities and evaluate AI-generated responses.",
+        "Presented research findings through technical reports and presentations."
       ]
     },
     {
       "company": "EPI Power",
       "position": "Electrician",
       "website": "",
-      "startDate": "",
-      "endDate": "",
-      "summary": "Gained hands-on experience working with electrical systems and equipment.",
+      "startDate": "2024-10",
+      "endDate": "2025-04",
+      "summary": "Worked on electrical installations for commercial construction projects in Des Moines, Iowa.",
       "highlights": [
-        "Worked with electrical equipment and installations",
-        "Gained hands-on experience with electrical systems",
-        "Worked with tools and equipment in a professional environment",
-        "Developed practical troubleshooting and problem-solving skills"
+        "Installed underground PVC conduit systems and cable tray infrastructure.",
+        "Assisted with cable pulling, routing, and electrical terminations.",
+        "Worked with electrical panels, wiring, and testing equipment.",
+        "Followed electrical codes and safety procedures.",
+        "Collaborated with electricians and project teams to complete installations."
       ]
-    }
-  ],
-
-  "volunteer": [
+    },
     {
-      "organization": "Technical Projects",
+      "company": "Uber",
+      "position": "Driver — Independent Contractor",
       "website": "",
-      "position": "AI Security Research",
-      "startDate": "",
-      "endDate": "",
-      "summary": "Worked on projects exploring security weaknesses in artificial intelligence systems.",
+      "startDate": "2020",
+      "endDate": "Present",
+      "summary": "Provide transportation services as an independent driver.",
       "highlights": [
-        "Tested large language models using jailbreaking techniques",
-        "Explored prompt-based attacks and AI system behavior",
-        "Studied RAG poisoning and how untrusted information can affect AI responses",
-        "Analyzed security risks involving large language models and RAG systems"
+        "Communicate with passengers and provide customer service.",
+        "Plan routes and adapt to traffic conditions.",
+        "Manage my schedule and vehicle upkeep."
       ]
     }
   ],
-
+  "volunteer": [],
   "references": [
     {
       "name": "Available upon request"
