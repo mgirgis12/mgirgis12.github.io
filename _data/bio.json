@@ -98,42 +98,26 @@
         "AI Response Evaluation"
       ]
     }
-  ],
-  "education": [
-    {
-      "institution": "University of Hawaiʻi at Mānoa",
-      "area": "Computer Engineering",
-      "studyType": "B.S.",
-      "startDate": "2021",
-      "endDate": "2026",
-      "courses": [
-        "Basic Circuit Analysis I and II",
-        "Signal and System Analysis",
-        "Microelectronic Circuits I and Lab",
-        "Physical Electronics",
-        "Engineering Electromagnetics I",
-        "Introduction to Digital Design",
-        "Digital Systems and Computer Design and Lab",
-        "Software Engineering",
-        "Database Systems",
-        "Computer Forensics and Investigations"
-      ]
-    },
-    {
-      "institution": "Honolulu Community College",
-      "area": "Natural Sciences — Engineering Concentration",
-      "studyType": "Associate of Science",
-      "startDate": "",
-      "endDate": "2024",
-      "courses": [
-        "Calculus II, III, and IV",
-        "General Physics I and II with Labs",
-        "General Chemistry I and II",
-        "Programming for Engineers",
-        "Basic Circuit Analysis I"
-      ]
-    }
-  ],
+  ],"education": [
+  {
+    "institution": "University of Hawaiʻi at Mānoa",
+    "area": "Computer Engineering",
+    "studyType": "B.S.",
+    "startDate": "2021",
+    "endDate": "2026",
+    "courses": [
+      "Relevant coursework: Circuit Analysis, Microelectronic Circuits, Digital Design, Signal and System Analysis, Software Engineering."
+    ]
+  },
+  {
+    "institution": "Honolulu Community College",
+    "area": "Natural Sciences — Engineering Concentration",
+    "studyType": "Associate of Science",
+    "startDate": "",
+    "endDate": "2024",
+    "courses": []
+  }
+],
   "work": [
     {
       "company": "UAC Builders",
