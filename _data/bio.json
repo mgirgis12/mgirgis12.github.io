@@ -163,19 +163,19 @@
         "Collaborated with electricians and project teams to complete installations."
       ]
     },
-    {
-      "company": "Uber",
-      "position": "Driver — Independent Contractor",
-      "website": "",
-      "startDate": "2020",
-      "endDate": "Present",
-      "summary": "Provide transportation services as an independent driver.",
-      "highlights": [
-        "Communicate with passengers and provide customer service.",
-        "Plan routes and adapt to traffic conditions.",
-        "Manage my schedule and vehicle upkeep."
-      ]
-    }
+      {
+    "company": "Uber, Lyft, Spark Driver, and Amazon Flex",
+    "position": "Independent Driver",
+    "website": "",
+    "startDate": "2020",
+    "endDate": "Present",
+    "summary": "Provide rideshare and delivery services through multiple platforms.",
+    "highlights": [
+      "Communicate with passengers and customers.",
+      "Plan routes and adapt to traffic conditions.",
+      "Manage scheduling, pickups, and deliveries."
+    ]
+  }
   ],
   "references": [
     {
