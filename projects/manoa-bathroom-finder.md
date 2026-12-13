@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/manoa-bathroom-finder.png
+image: img/manoa-bathroom-finder-square.png
 title: "Manoa Bathroom Finder"
 date: 2026-12-12
 published: true
