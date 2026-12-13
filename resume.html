@@ -72,10 +72,10 @@ layout: home
       </div>
       <div class="col-lg-9">
         {% for entry in site.data.bio.skills %}
-          <p class="mb-1">
-            <b>{{ entry.name }}:</b>
-            {{ entry.keywords | join: ", " }}
-          </p>
+        <p class="mb-1">
+          <b>{{ entry.name }}:</b>
+          {{ entry.keywords | join: ", " }}
+        </p>
         {% endfor %}
       </div>
     </div>
@@ -129,6 +129,51 @@ layout: home
     </div>
     {% endif %}
 
+    <!-- Academic projects and individual contributions -->
+    {% if site.data.bio.academicProjects.size > 0 %}
+    <div class="row pt-4 align-items-start">
+      <div class="col-lg-3">
+        <h1 class="display-6 text-start m-0">Academic Projects</h1>
+      </div>
+      <div class="col-lg-9">
+        {% for entry in site.data.bio.academicProjects %}
+        <div class="row mb-4">
+          <div class="col-md-9">
+            <p class="mb-0"><b>{{ entry.position }}</b></p>
+
+            {% if entry.organization != blank %}
+              <p class="mb-0">{{ entry.organization }}</p>
+            {% endif %}
+
+            {% if entry.website != blank %}
+            <p class="mb-0">
+              <a href="{{ entry.website }}">View project website</a>
+            </p>
+            {% endif %}
+
+            {% if entry.summary != blank %}
+              <p class="mb-0">{{ entry.summary }}</p>
+            {% endif %}
+
+            {% if entry.highlights.size > 0 %}
+            <ul class="mt-1">
+              {% for highlight in entry.highlights %}
+                <li>{{ highlight }}</li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+          </div>
+
+          <!-- Project semester, such as Fall 2026 -->
+          <div class="col-md-3">
+            <p class="m-0 text-md-end">{{ entry.term }}</p>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+
     <!-- Work experience and responsibilities -->
     {% if site.data.bio.work.size > 0 %}
     <div class="row pt-4 align-items-start">
@@ -160,7 +205,7 @@ layout: home
             {% endif %}
           </div>
 
-          <!-- Work dates show months when available and avoid repeating identical dates -->
+          <!-- Work dates show months when available -->
           <div class="col-md-3">
             <p class="m-0 text-md-end">
               {% if entry.startDate != blank %}
@@ -184,65 +229,6 @@ layout: home
                   {{ end_date | date: "%B %Y" }}
                 {% else %}
                   {{ entry.endDate }}
-                {% endif %}
-              {% endif %}
-            </p>
-          </div>
-        </div>
-        {% endfor %}
-      </div>
-    </div>
-    {% endif %}
-
-    <!-- Activities appear only when entries are available -->
-    {% if site.data.bio.volunteer.size > 0 %}
-    <div class="row pt-4 align-items-start">
-      <div class="col-lg-3">
-        <h1 class="display-6 text-start m-0">Activities</h1>
-      </div>
-      <div class="col-lg-9">
-        {% for entry in site.data.bio.volunteer %}
-        <div class="row mb-3">
-          <div class="col-md-9">
-            <p class="mb-0">
-              <b>{{ entry.position }}{% if entry.organization != blank %}, {{ entry.organization }}{% endif %}</b>
-            </p>
-
-            {% if entry.website != blank %}
-            <p class="mb-0">
-              <a href="{{ entry.website }}">{{ entry.website | remove: "http://" | remove: "https://" }}</a>
-            </p>
-            {% endif %}
-
-            {% if entry.summary != blank %}
-              <p class="mb-0">{{ entry.summary }}</p>
-            {% endif %}
-
-            {% if entry.highlights.size > 0 %}
-            <ul>
-              {% for highlight in entry.highlights %}
-                <li>{{ highlight }}</li>
-              {% endfor %}
-            </ul>
-            {% endif %}
-          </div>
-
-          <!-- Activity dates displayed as years -->
-          <div class="col-md-3">
-            <p class="m-0 text-md-end">
-              {% if entry.startDate != blank %}
-                {{ entry.startDate | slice: 0, 4 }}
-              {% endif %}
-
-              {% if entry.startDate != blank and entry.endDate != blank and entry.startDate != entry.endDate %}
-                &ndash;
-              {% endif %}
-
-              {% if entry.endDate != blank and entry.endDate != entry.startDate %}
-                {% if entry.endDate == "Present" %}
-                  Present
-                {% else %}
-                  {{ entry.endDate | slice: 0, 4 }}
                 {% endif %}
               {% endif %}
             </p>
